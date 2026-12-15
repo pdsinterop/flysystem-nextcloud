@@ -261,7 +261,7 @@ class NextcloudContacts implements FilesystemAdapter
                 return new DirectoryAttributes(
                     $attributes['path'],
                     $attributes['visibility'],
-                    $attributes['time']
+                    $attributes['timestamp']
                 );
             }, $addressBooks);
         } else {

@@ -256,7 +256,7 @@ class NextcloudCalendar implements FilesystemAdapter
                 return new DirectoryAttributes(
                     $attributes['path'],
                     $attributes['visibility'],
-                    $attributes['time']
+                    $attributes['timestamp']
                 );
             }, $calendars);
         } else {

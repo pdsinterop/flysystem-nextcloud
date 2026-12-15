@@ -226,7 +226,7 @@ class Nextcloud implements FilesystemAdapter
                     return new DirectoryAttributes(
                         $attributes['path'],
                         $attributes['visibility'],
-                        $attributes['time']
+                        $attributes['timestamp']
                     );
                 } else {
                     return new FileAttributes(
